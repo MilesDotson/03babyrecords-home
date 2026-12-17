@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="03 Baby Records, an independent record label."><title>03 Baby Records</title>
 <style>
+/* Three fixed-position marks, one change every 3.2 seconds. */
+.feed .m3{display:none}
+@media(prefers-reduced-motion:no-preference){.feed .mark{animation-name:three-station;animation-duration:9.6s}.feed .m1{animation-delay:-6.4s}.feed .m2{animation-delay:-3.2s}}
+@keyframes three-station{0%{opacity:1}33.333333%,100%{opacity:0}}
+
 :root{color-scheme:dark;background:#000;color:#f1efea}body{margin:0}main{min-height:100vh;min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden}.entry{display:block;position:relative;width:min(80vw,29rem);aspect-ratio:1.28;outline-offset:.4rem;color:inherit;text-decoration:none}.entry:focus-visible{outline:1px solid #ddd}.feed{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}.mark{grid-area:1/1;display:grid;place-items:center;opacity:0;text-align:center;white-space:nowrap}.m0{opacity:1}.mark svg{width:clamp(9rem,31vw,18rem);height:auto;display:block;mix-blend-mode:screen}.mark b,.mark small{display:block}
 .race{font-family:Impact,Haettenschweiler,'Arial Narrow',sans-serif;transform:skewX(-11deg)}.race b{font-size:clamp(2rem,11vw,6.05rem);line-height:.9;letter-spacing:-.075em}.race span{margin-left:.11em}.race small{font:700 clamp(.48rem,2vw,.75rem)/1.2 Arial,sans-serif;letter-spacing:.32em;margin-top:1em}
 .stamp{font-family:ui-monospace,'SFMono-Regular',Consolas,monospace;border:1px solid currentColor;padding:.28em .66em .42em;line-height:1}.stamp b{font-size:clamp(3rem,13vw,7.25rem);letter-spacing:-.12em;padding-right:.09em}.stamp small{font-size:clamp(.5rem,2.5vw,.86rem);letter-spacing:.15em;border-top:1px solid currentColor;padding-top:.6em;margin-top:.15em}
